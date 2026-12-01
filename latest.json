@@ -1,21 +1,21 @@
 {
-  "version": "1.1.1",
+  "version": "1.1.2",
   "api_version": 1,
   "min_android_version_code": 5,
   "channel": "stable",
-  "published_at": "2026-12-01T19:35:33Z",
+  "published_at": "2026-12-01T19:47:20Z",
   "release_notes": "Bug fixes and improvements.",
   "artifacts": {
     "win-x64": {
-      "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.1.1/LazyAssistantSetup.exe",
+      "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.1.2/LazyAssistantSetup.exe",
       "sha256": "37ab6d7ee8f4ef36dff4b3af1235a8994619dcd853f286eeecc11bee58671151"
     }
   },
   "android": {
-    "versionName": "1.1.1",
+    "versionName": "1.1.2",
     "versionCode": 5,
-    "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.1.1/LazyAssistant-v1.1.1.apk",
-    "sha256": "225272e2d1d0abd954db3691be6761c0064912641f6bb665cb204b558caa3680"
+    "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.1.2/LazyAssistant-v1.1.2.apk",
+    "sha256": "97c8d9933c88e728caefc0ac513cc50743f905ce4221a71c14677ef27e731eac"
   },
-  "signature": "RLijhay7U6HmWka5RQEA3EbXivDCMzZiNQ/0tlpLQxFdOP8bYETRVlIdLn1Dt23vlekL4+P/G+ohmbt422ZoCw=="
+  "signature": "36XdrQS+ySIUUk8/ol++smJWN12qefV0CihQlPutSNQNlVQSDinKfyTaTf6xEXokDeJ8/DXQJc7y7avNcPSLCw=="
 }
