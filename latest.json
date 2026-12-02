@@ -3,19 +3,19 @@
   "api_version": 1,
   "min_android_version_code": 5,
   "channel": "stable",
-  "published_at": "2026-12-02T18:45:53Z",
+  "published_at": "2026-12-02T18:50:36Z",
   "release_notes": "Removed a significant amount of legacy code and obsolete components from earlier test versions.\nEliminated backward compatibility requirements for legacy test releases to simplify the codebase.\nImproved platform maintainability, stability, and overall performance.\nStreamlined the user experience, making the platform more intuitive and easier for new users to adopt.\nReduced technical debt and enhanced compatibility with current and future platform enhancements.",
   "artifacts": {
     "win-x64": {
-      "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.1.2/LazyAssistantSetup.exe",
+      "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.1.3/LazyAssistantSetup.exe",
       "sha256": "203053de52f3bad5a3955965e08017ddc4cc9911afdb18f611bcbf9ed42e9ec4"
     }
   },
   "android": {
-    "versionName": "1.1.2",
+    "versionName": "1.1.3",
     "versionCode": 5,
-    "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.1.2/LazyAssistant-v1.1.2.apk",
+    "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.1.3/LazyAssistant-v1.1.3.apk",
     "sha256": "5ec09c3435a16902e550a2fa583cdd06cd1cee0b4d011650eda68b30083afca0"
   },
-  "signature": "TspRPhGx2wKl91zPeNkNKf1F+B6JE+fkyoXWb4FLMbphsyB2YAVMv6qdzWXtTHQZkW7j/vMIcDbZ4KTfmugrAw=="
+  "signature": "KW9DuDyoXFALnbAR4lf//B+OcdvVHAybhV3Eul70u7aN3lMowi74atWG2WgsP0EWkYp4AeV4S3p8tlB3NJVRBA=="
 }
