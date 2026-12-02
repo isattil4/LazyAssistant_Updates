@@ -3,7 +3,7 @@
   "api_version": 1,
   "min_android_version_code": 5,
   "channel": "stable",
-  "published_at": "2026-12-01T19:47:20Z",
+  "published_at": "2026-12-02T14:41:02Z",
   "release_notes": "Bug fixes and improvements.",
   "artifacts": {
     "win-x64": {
@@ -15,7 +15,7 @@
     "versionName": "1.1.2",
     "versionCode": 5,
     "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.1.2/LazyAssistant-v1.1.2.apk",
-    "sha256": "97c8d9933c88e728caefc0ac513cc50743f905ce4221a71c14677ef27e731eac"
+    "sha256": "48c5031e1a6fc71477079f40dff2493a095a5047823619ca94a7ed8f5a088829"
   },
-  "signature": "36XdrQS+ySIUUk8/ol++smJWN12qefV0CihQlPutSNQNlVQSDinKfyTaTf6xEXokDeJ8/DXQJc7y7avNcPSLCw=="
+  "signature": "gx2RXOfz3eimBCRfXrupFVb8Euk2ZsbOHsw/FuNmecF2bC+Fm9mfbFBhPNEiiaCQAVm9xqMqMZ2AQjL/WUtqBA=="
 }
