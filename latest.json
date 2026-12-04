@@ -3,8 +3,8 @@
   "api_version": 1,
   "min_android_version_code": 5,
   "channel": "stable",
-  "published_at": "2026-12-04T17:55:50Z",
-  "release_notes": "Fixed a bug with subtitle loading",
+  "published_at": "2026-12-04T19:32:15Z",
+  "release_notes": "Fixed a bug with subtitle loading, and decoupled app update from server update",
   "artifacts": {
     "win-x64": {
       "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.1.5/LazyAssistantSetup.exe",
@@ -15,7 +15,7 @@
     "versionName": "1.1.5",
     "versionCode": 5,
     "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.1.5/LazyAssistant-v1.1.5.apk",
-    "sha256": "964eade9cc7c1d769f556094bb02e3dde45f3b6769275366ac876353d06a6572"
+    "sha256": "94b57800ba1f664f35b41f9ae82da252c2d41c6786fbeb2e57b6e5ac760ba789"
   },
-  "signature": "inBRLPzL04BY2IWTqiKozOZE5BezVn3SwDgO3n0mCGi6/BL3iSINoBzBgCAuL+8UQD/dNRI8dwhJkAlvA75+Ag=="
+  "signature": "Y++k0VBsQcazBvgc+MljaxTkmGM4OazEH6DZIi1C2d7ND42sYaexhFoC93y+i1N3BkoJP3o2MKMKPTvsPsNTBg=="
 }
