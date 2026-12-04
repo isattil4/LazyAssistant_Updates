@@ -1,21 +1,21 @@
 {
-  "version": "1.1.4",
+  "version": "1.1.5",
   "api_version": 1,
   "min_android_version_code": 5,
   "channel": "stable",
-  "published_at": "2026-12-02T22:00:08Z",
-  "release_notes": "Added Support for loading Subtitles from the Folder Picker in VLC",
+  "published_at": "2026-12-04T17:55:50Z",
+  "release_notes": "Fixed a bug with subtitle loading",
   "artifacts": {
     "win-x64": {
-      "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.1.4/LazyAssistantSetup.exe",
-      "sha256": "342a06abd8aa34e3d8dcbf382f5a8fce92ec42023d4c252fbc703114aa9f1a52"
+      "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.1.5/LazyAssistantSetup.exe",
+      "sha256": "6029d7ecd9eb1895ac4be1b7a3800f7186949ec4ce193226ce9567e6e5c10adb"
     }
   },
   "android": {
-    "versionName": "1.1.4",
+    "versionName": "1.1.5",
     "versionCode": 5,
-    "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.1.4/LazyAssistant-v1.1.4.apk",
-    "sha256": "f481d92f605d1fdcdd4eafa92bf1bb63e59d3d70fe90528c363912cda012c8fb"
+    "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.1.5/LazyAssistant-v1.1.5.apk",
+    "sha256": "964eade9cc7c1d769f556094bb02e3dde45f3b6769275366ac876353d06a6572"
   },
-  "signature": "mTEYM/sL2szqmWsjpkh+ijEA2k1hoL3HmoLvBNCtP+CAdaNa+CDmdfImWEWH4iDrepOyoYeOvZFEnWQ2TLM6AQ=="
+  "signature": "inBRLPzL04BY2IWTqiKozOZE5BezVn3SwDgO3n0mCGi6/BL3iSINoBzBgCAuL+8UQD/dNRI8dwhJkAlvA75+Ag=="
 }
