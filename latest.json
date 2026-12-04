@@ -1,21 +1,21 @@
 {
-  "version": "1.1.5",
+  "version": "1.1.6",
   "api_version": 1,
   "min_android_version_code": 5,
   "channel": "stable",
-  "published_at": "2026-12-04T19:32:15Z",
-  "release_notes": "Fixed a bug with subtitle loading, and decoupled app update from server update",
+  "published_at": "2026-12-04T20:11:32Z",
+  "release_notes": "Restrict cancel capability for guest profiles",
   "artifacts": {
     "win-x64": {
-      "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.1.5/LazyAssistantSetup.exe",
-      "sha256": "6029d7ecd9eb1895ac4be1b7a3800f7186949ec4ce193226ce9567e6e5c10adb"
+      "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.1.6/LazyAssistantSetup.exe",
+      "sha256": "843e7203797f3bf06d2e344ecebf301d95cb35e83393fb28b407bc4a84e98e5f"
     }
   },
   "android": {
-    "versionName": "1.1.5",
+    "versionName": "1.1.6",
     "versionCode": 5,
-    "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.1.5/LazyAssistant-v1.1.5.apk",
-    "sha256": "94b57800ba1f664f35b41f9ae82da252c2d41c6786fbeb2e57b6e5ac760ba789"
+    "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.1.6/LazyAssistant-v1.1.6.apk",
+    "sha256": "f0c4190bdcd767aca0b50220e54ce6436625e78340f6ee0ec52d417623d94235"
   },
-  "signature": "Y++k0VBsQcazBvgc+MljaxTkmGM4OazEH6DZIi1C2d7ND42sYaexhFoC93y+i1N3BkoJP3o2MKMKPTvsPsNTBg=="
+  "signature": "OOJ6jTv9+G8hRvS//QGkm2i3W3wJ+SxHQYMJpdy538kIUleQhq9DJvLhoXG94yLCEkIHB7YuU6xIY5j6HGrcAg=="
 }
