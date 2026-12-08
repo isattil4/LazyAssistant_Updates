@@ -3,19 +3,19 @@
   "api_version": 1,
   "min_android_version_code": 5,
   "channel": "stable",
-  "published_at": "2026-12-08T21:03:56Z",
+  "published_at": "2026-12-08T21:44:44Z",
   "release_notes": "Refined App navigation((now you can swipe between tabs)\nDistinct Haptic Intensity Levels\nMAterial You was not working well with Amoled Black now that is fixed\nGuest VLC-Only Policy Enforcement: Added a toggleable guest_vlc_only security policy in the Web Dashboard\nRPerformance & Battery/UI Optimizations",
   "artifacts": {
     "win-x64": {
       "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.2.0/LazyAssistantSetup.exe",
-      "sha256": "6053f3accc4d68814a76e4a61f757472b0c61a344d765e9515b493b51125a77d"
+      "sha256": "36618316883773922c53725b2cf529f2b739583cb542494b10de3d1b1e7217f9"
     }
   },
   "android": {
     "versionName": "1.2.0",
     "versionCode": 5,
     "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.2.0/LazyAssistant-v1.2.0.apk",
-    "sha256": "5ebb4523d6dcbd9477405b76a78967b3f2a9b901c025db36684008ef32462774"
+    "sha256": "ec2803abaed93d337d0190fe626f4d9399852c896cea118a909dcc2e6b5d8739"
   },
-  "signature": "Jyuk9xV9q5ZqOYD42CnZLk26WMs2KiVnL8IWZAm4SCuQ6kPyfz9vIlO4EfJrYtgKIScWi+yGs7wSQ5L2rEhHDg=="
+  "signature": "13AlUdGPotQcnRjlOcxWsSITKTraXw0DKoGYwc8MEO4cdVqQfW7v5Zqh2BSfW5pmrTQ0NVku6XZsUb3SXWiBCg=="
 }
