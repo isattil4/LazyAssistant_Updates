@@ -1,21 +1,21 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.5",
   "api_version": 1,
   "min_android_version_code": 5,
   "channel": "stable",
-  "published_at": "2026-12-08T21:44:44Z",
-  "release_notes": "Refined App navigation((now you can swipe between tabs)\nDistinct Haptic Intensity Levels\nMAterial You was not working well with Amoled Black now that is fixed\nGuest VLC-Only Policy Enforcement: Added a toggleable guest_vlc_only security policy in the Web Dashboard\nRPerformance & Battery/UI Optimizations",
+  "published_at": "2026-12-12T12:20:44Z",
+  "release_notes": "Resume UI & Series Detection\nMajor Server & Android Performance Refactoring",
   "artifacts": {
     "win-x64": {
-      "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.2.0/LazyAssistantSetup.exe",
-      "sha256": "36618316883773922c53725b2cf529f2b739583cb542494b10de3d1b1e7217f9"
+      "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.2.5/LazyAssistantSetup.exe",
+      "sha256": "c0de3cea5278c2f8032a3f403c2e47dd36bf173f631c4f90c9dd174630bb5d9f"
     }
   },
   "android": {
-    "versionName": "1.2.0",
+    "versionName": "1.2.5",
     "versionCode": 5,
-    "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.2.0/LazyAssistant-v1.2.0.apk",
-    "sha256": "ec2803abaed93d337d0190fe626f4d9399852c896cea118a909dcc2e6b5d8739"
+    "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.2.5/LazyAssistant-v1.2.5.apk",
+    "sha256": "e71fe210f4d31850a10fe8e4328d9ddc24ad9b2d935834f405d39308b0b31511"
   },
-  "signature": "13AlUdGPotQcnRjlOcxWsSITKTraXw0DKoGYwc8MEO4cdVqQfW7v5Zqh2BSfW5pmrTQ0NVku6XZsUb3SXWiBCg=="
+  "signature": "lJeUNF4zZcOqUcGz7hdZ375xhtvcvQJtQQ8M6qqZr56L+JFonNUn5cBsneAKxnNMtEc+OCyslYcHBJcy9/32BQ=="
 }
