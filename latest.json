@@ -1,21 +1,21 @@
 {
-  "version": "1.2.5",
+  "version": "1.3.0",
   "api_version": 1,
   "min_android_version_code": 5,
   "channel": "stable",
-  "published_at": "2026-12-12T12:20:44Z",
-  "release_notes": "Resume UI & Series Detection\nMajor Server & Android Performance Refactoring",
+  "published_at": "2026-12-20T16:53:56Z",
+  "release_notes": "More reliable PC server \nFaster dashboard & live updates\nCleaner dashboard launch\nBetter stability & data safety",
   "artifacts": {
     "win-x64": {
-      "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.2.5/LazyAssistantSetup.exe",
-      "sha256": "c0de3cea5278c2f8032a3f403c2e47dd36bf173f631c4f90c9dd174630bb5d9f"
+      "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.3.0/LazyAssistantSetup.exe",
+      "sha256": "7490f739650e1083be1a2706256eb5ec1c109fea1308694a458ff94887f856d2"
     }
   },
   "android": {
-    "versionName": "1.2.5",
+    "versionName": "1.3.0",
     "versionCode": 5,
-    "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.2.5/LazyAssistant-v1.2.5.apk",
-    "sha256": "e71fe210f4d31850a10fe8e4328d9ddc24ad9b2d935834f405d39308b0b31511"
+    "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.3.0/LazyAssistant-v1.3.0.apk",
+    "sha256": "d3d21ccc561a9789fd0012d6c5683ab8f4bd113ebdfd5e2fdcbd82a5a8cff1ff"
   },
-  "signature": "lJeUNF4zZcOqUcGz7hdZ375xhtvcvQJtQQ8M6qqZr56L+JFonNUn5cBsneAKxnNMtEc+OCyslYcHBJcy9/32BQ=="
+  "signature": "LOtmZQWCR00ZQ1Z5nqhSEedUk4MQrn+/in0L+FOKfBnEaOoMtDjo+x8uX11SGws+h0jcTC+YZhAjEyX9x5j0Cg=="
 }
