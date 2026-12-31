@@ -3,19 +3,19 @@
   "api_version": 1,
   "min_android_version_code": 5,
   "channel": "stable",
-  "published_at": "2026-12-30T13:32:42Z",
+  "published_at": "2026-12-31T13:11:40Z",
   "release_notes": "Stability and Fixed UI issues",
   "artifacts": {
     "win-x64": {
-      "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.3.0/LazyAssistantSetup.exe",
+      "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.4.0/LazyAssistantSetup.exe",
       "sha256": "f0f6a3a329eefe9b75cf1eceab1b0817c134317e4fee6a212bf4d3d22e0a4f72"
     }
   },
   "android": {
-    "versionName": "1.3.0",
+    "versionName": "1.4.0",
     "versionCode": 5,
-    "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.3.0/LazyAssistant-v1.3.0.apk",
+    "url": "https://github.com/isattil4/LazyAssistant_Updates/releases/download/v1.4.0/LazyAssistant-v1.4.0.apk",
     "sha256": "5ea388c68d14f8d7fcacb86b947bc42de5eec044af1d715e4e8c4708d0c555ae"
   },
-  "signature": "cuLqFJstPIjVESPPtL6jDLxxaoKiNXIMAzsyKCyOOsUJiJAFd8WMF/EqQAcRhYCUAswhbbP2sIN3CSVO4j5lAw=="
+  "signature": "WXPQ8JAhshy9MrBcvbMUqirxhFkIWKZl906GeWUiX95ixU0+mQGS8fwikxXdwJZLNoNZwmccIUWmptgi2d5eDg=="
 }
